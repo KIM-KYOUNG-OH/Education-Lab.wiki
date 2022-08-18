@@ -99,6 +99,7 @@
 - 공지사항 도메인
 
 # 이벤트 스토밍
+https://drive.google.com/file/d/1aTwq4LV-Wjyg8f_I7elqrf5EnQ46zdoY/view?usp=sharing  
 [참고](https://www.msaschool.io/operation/design/design-three/)
 
 # 플로우 차트
