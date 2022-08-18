@@ -99,7 +99,7 @@
 - 공지사항 도메인
 
 # 이벤트 스토밍
-https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
+👉 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
 
 # 플로우 차트
 
