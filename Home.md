@@ -100,7 +100,6 @@
 
 # 이벤트 스토밍
 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
-[참고](https://www.msaschool.io/operation/design/design-three/)
 
 # 플로우 차트
 
