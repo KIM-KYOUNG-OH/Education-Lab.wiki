@@ -98,6 +98,9 @@
     - 답글의 답글
 - 공지사항 도메인
 
+# 이벤트 스토밍
+[참고](https://www.msaschool.io/operation/design/design-three/)
+
 # 플로우 차트
 
 # 소프트웨어 아키텍처
