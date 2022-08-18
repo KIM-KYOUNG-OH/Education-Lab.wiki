@@ -100,7 +100,7 @@
 
 # 소프트웨어 아키텍처
 
-<img width="768" alt="스크린샷 2022-08-17 오후 8 16 20" src="https://user-images.githubusercontent.com/66231761/185105482-0a52d602-596f-43b5-9721-33bd3d82342d.png">
+<img width="760" alt="스크린샷 2022-08-18 오후 4 20 47" src="https://user-images.githubusercontent.com/66231761/185334380-3dab18b1-29d7-45dd-9712-a490565c486b.png">
 
 # 도메인 아키텍처
 
