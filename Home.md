@@ -140,4 +140,5 @@
 - Table Default Field
   - create_date: timestamp
   - update_date: timestamp
+- pk는 항상 single key로 별도의 id를 둠
 
