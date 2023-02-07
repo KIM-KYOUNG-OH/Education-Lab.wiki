@@ -136,6 +136,4 @@
   - 네이밍 룰
     - xxxProvider : 외부 라이브러리와 연동괸 경우
     - xxxFactory : 팩토리 패턴 적용시
-# 플로우 차트
 
-# Class Diagram
