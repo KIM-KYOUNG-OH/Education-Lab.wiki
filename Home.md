@@ -20,7 +20,7 @@
 
 👉 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
 
-# 주요 도메인
+# 요구사항
 
 ### 인증 도메인  
 
