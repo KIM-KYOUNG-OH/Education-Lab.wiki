@@ -131,9 +131,13 @@
   - 공지사항 등록
 
 # 코드 컨벤션
-
-  - 도메인형 패키지 구조를 따른다
-  - 네이밍 룰
-    - xxxProvider : 외부 라이브러리와 연동괸 경우
-    - xxxFactory : 팩토리 패턴 적용시
+### Java
+- 도메인형 패키지 구조를 따른다
+- 네이밍 룰
+  - xxxProvider : 외부 라이브러리와 연동괸 경우
+  - xxxFactory : 팩토리 패턴 적용시
+### DB
+- Table Default Field
+  - create_date: timestamp
+  - update_date: timestamp
 
