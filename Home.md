@@ -12,13 +12,13 @@
 
 <img width="760" alt="스크린샷 2022-08-18 오후 4 20 47" src="https://user-images.githubusercontent.com/66231761/185334380-3dab18b1-29d7-45dd-9712-a490565c486b.png">
 
-# 도메인 아키텍처
-
-👉 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
-
 # ERD
 
 <img width="378" alt="스크린샷 2023-02-07 오후 3 57 35" src="https://user-images.githubusercontent.com/66231761/217170673-f3bee122-6562-441e-9692-18a45c84a852.png">
+
+# 도메인 아키텍처
+
+👉 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
 
 # 주요 도메인
 
