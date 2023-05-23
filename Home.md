@@ -16,6 +16,9 @@
 
 <img width="378" alt="스크린샷 2023-02-07 오후 3 57 35" src="https://user-images.githubusercontent.com/66231761/217170673-f3bee122-6562-441e-9692-18a45c84a852.png">
 
+# 프로토타입
+👉 https://ovenapp.io/view/vwVyQc5R62zoEe6j4EK0ilXiwM6bENzZ/Yng8y
+
 # 도메인 아키텍처
 
 👉 https://drive.google.com/file/d/1ppzgYnSOwQoOXQQ3T2BwNLllJNqNxii8/view?usp=sharing  
